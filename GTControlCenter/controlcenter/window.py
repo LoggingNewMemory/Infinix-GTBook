@@ -843,7 +843,7 @@ class MainWindow(Adw.ApplicationWindow):
         img.set_can_shrink(True)
         img_box.append(img)
         
-        lbl_credit = Gtk.Label(label="GT Control Center - By: Kanagawa Yamada")
+        lbl_credit = Gtk.Label(label="GT Control Center - By: Kana Wesley Yamada")
         lbl_credit.add_css_class("stat-sub")
         lbl_credit.set_margin_top(20)
         img_box.append(lbl_credit)
